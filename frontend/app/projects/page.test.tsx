@@ -11,6 +11,7 @@ describe("Projects page", () => {
     expect(screen.getByText("PublicIs-MOA")).toBeInTheDocument();
     expect(screen.getByText("낭만인프라 (Nangman Infra)")).toBeInTheDocument();
     expect(screen.getByText("321km")).toBeInTheDocument();
+    expect(screen.getByText("AI 생성 방화벽 룰 검증 파이프라인")).toBeInTheDocument();
   });
 
   it("낭만인프라 카드는 팀 홈페이지로 연결된다", () => {

@@ -39,6 +39,15 @@ const PROJECTS: Project[] = [
     linkLabel: "Website",
   },
   {
+    id: 8,
+    title: "AI 생성 방화벽 룰 검증 파이프라인",
+    description:
+      "LLM이 자연어 요구사항으로 만든 방화벽 룰을 Podman 격리 랩에서 정적·동적으로 검증하고, 위험도에 따라 선별 적용하며, 이상 시 자동 롤백하는 4인 팀 프로젝트입니다(컴퓨터공학 특론). 저는 격리 랩, 룰 적용·감시·자동 롤백(deployer가 죽어도 방화벽이 스스로 복원하는 데드맨 타이머 포함), 배치 실행과 통합을 맡았고, 구현은 AI 코딩 도구와 협업했습니다. 실행에 실패한 검사를 차단·통과로 기록하지 않는 측정 원칙을 두고 1,113회 실험(실행 실패 0)을 돌려, 오류 주입 63개 중 46개는 동적 검증만 잡는다는 것과 롤백 복구가 평균 0.363초임을 확인했습니다.",
+    tags: ["Podman", "nftables", "Python", "Ollama (LLM)", "자동 롤백"],
+    link: "https://github.com/fire-balll/ai-firewall-validation",
+    linkLabel: "GitHub",
+  },
+  {
     id: 4,
     title: "클라우드스퀘어 현장실습 (NCP 인프라)",
     description:
