@@ -50,9 +50,9 @@ const PROJECTS: Project[] = [
       src: "/diagrams/ai-firewall-pipeline.webp",
       alt: "AI 생성 방화벽 룰 검증 파이프라인 아키텍처",
       width: 2400,
-      height: 822,
+      height: 867,
       caption:
-        "팀원 PC에서 생성한 후보를 GitHub에 커밋, 검증 VM에서 정적 검증 → 위험도 분기 → Podman 랩 적용·감시·롤백 · 오류 주입 룰셋은 팀이 직접 작성",
+        "팀원 PC에서 생성한 후보를 GitHub에 커밋, 검증 VM에서 정적 검증 → 위험도 분기 → Podman 랩 적용·감시·롤백 · 반려·롤백 이유는 피드백 JSON으로 2라운드 재생성 · 오류 주입 룰셋은 팀이 직접 작성",
     },
   },
   {
