@@ -14,6 +14,13 @@ const AWARDS = [
   { name: "SP!ED2025 Gold Award (iRE-Asia)", date: "2025.08" },
 ] as const;
 
+const PUBLICATIONS = [
+  {
+    name: "「연합학습에 대한 최신 연구동향」, 한국통신학회 추계종합학술발표회 (1저자, 포스터)",
+    date: "2025.11",
+  },
+] as const;
+
 function DatedList({
   items,
 }: Readonly<{ items: readonly { name: string; date: string }[] }>) {
@@ -117,6 +124,12 @@ export default function ResumePage() {
         <section className="break-inside-avoid">
           <h2 className="mb-6 text-2xl font-bold">수상</h2>
           <DatedList items={AWARDS} />
+        </section>
+
+        {/* 학술 발표 */}
+        <section className="break-inside-avoid">
+          <h2 className="mb-6 text-2xl font-bold">학술 발표</h2>
+          <DatedList items={PUBLICATIONS} />
         </section>
 
         {/* 기술 스택 */}

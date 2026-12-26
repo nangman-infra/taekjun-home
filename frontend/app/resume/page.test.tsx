@@ -33,4 +33,15 @@ describe("Resume page", () => {
       screen.getByText("SP!ED2025 Gold Award (iRE-Asia)"),
     ).toBeInTheDocument();
   });
+
+  it("학술 발표를 렌더링한다", () => {
+    render(<ResumePage />);
+
+    expect(screen.getByText("학술 발표")).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        "「연합학습에 대한 최신 연구동향」, 한국통신학회 추계종합학술발표회 (1저자, 포스터)",
+      ),
+    ).toBeInTheDocument();
+  });
 });
