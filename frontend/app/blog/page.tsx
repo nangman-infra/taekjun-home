@@ -11,13 +11,13 @@ interface VelogPost {
 }
 
 async function fetchVelogPosts(): Promise<VelogPost[]> {
-  const res = await fetch("https://velog.io/graphql", {
+  const res = await fetch("https://v3.velog.io/graphql", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       query: `
-        query {
-          posts(username: "iamtaekjun") {
+        query Posts($input: GetPostsInput!) {
+          posts(input: $input) {
             title
             short_description
             thumbnail
@@ -27,6 +27,7 @@ async function fetchVelogPosts(): Promise<VelogPost[]> {
           }
         }
       `,
+      variables: { input: { username: "iamtaekjun" } },
     }),
     next: { revalidate: 3600 },
   });
